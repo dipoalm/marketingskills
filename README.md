@@ -114,6 +114,7 @@ See each skill's **Related Skills** section for the full dependency map.
 | [paywalls](skills/paywalls/) | When the user wants to create or improve in-app paywalls and upgrade moments, or asks when or how hard to ask free... |
 | [popups](skills/popups/) | When the user wants to create or improve popups, modals, slide-ins, sticky bars, and banners, or asks whether one will... |
 | [pricing](skills/pricing/) | When the user wants to set pricing and packaging, or asks what to charge, whether to raise prices, or how to move... |
+| [product-demand-forecasting](skills/product-demand-forecasting/) | Forecast SKU/product demand and reverse-plan creator/KOL budgets from content carryover, funnel conversion, weighted stock availability, external trends, and time-safe backtesting. |
 | [product-marketing](skills/product-marketing/) | When the user wants to create or update the product marketing context doc (.agents/product-marketing.md), or asks what... |
 | [programmatic-seo](skills/programmatic-seo/) | When the user wants SEO pages at scale from templates and data, or asks whether a page set will rank or look thin:... |
 | [prospecting](skills/prospecting/) | When the user wants to find and qualify prospects for outbound, or asks who to target first, which signal to... |
