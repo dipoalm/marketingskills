@@ -42,6 +42,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | paywalls | 2.1.5 | 2026-11-19 |
 | popups | 2.0.4 | 2026-11-09 |
 | pricing | 2.1.7 | 2026-11-09 |
+| product-demand-forecasting | 1.0.0 | 2026-12-03 |
 | product-marketing | 2.2.3 | 2026-11-09 |
 | programmatic-seo | 2.1.3 | 2026-11-09 |
 | prospecting | 1.8.0 | 2026-11-23 |
@@ -59,6 +60,10 @@ Current versions of all skills. Agents can compare against local versions to che
 | video | 2.4.7 | 2026-11-19 |
 
 ## Recent Changes
+
+### 2.15.0 (2026-12-03)
+
+- **product-demand-forecasting** (1.0.0): new multi-SKU demand forecasting skill with creator-content adstock, funnel and stock constraints, external demand shock handling, reverse KOL budget planning, and leakage-safe backtesting; includes technical and decision-record references.
 
 ### 2.14.29 (2026-11-25)
 
